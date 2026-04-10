@@ -11,7 +11,7 @@ class AppColors {
   static const Color background = Color(0xFFF5F5F5);
   static const Color textPrimary = Color(0xFF212121);
   static const Color textSecondary = Color(0xFF757575);
-  static const Color divider = Color(0xBDBDBD);
+  static const Color divider = Color(0xFFBDBDBD);
   static const Color icon = Color(0xFFBDBDBD);
   static const Color button = Color(0xFFE0E0E0);
   static const Color buttonText = Color(0xFF212121);
